@@ -1,4 +1,4 @@
-# Hi, I'm Aniket Kharad 👋
+# Hi, I'm Aniket Kharad 
 
 ### Full-Stack Developer | AI-Powered Applications | Problem Solver
 
