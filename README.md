@@ -2,7 +2,7 @@
 
 ### Full-Stack Developer | AI-Powered Applications | Problem Solver
 
-I'm a B.Tech Information Technology student passionate about building **full-stack web applications, REST APIs, and AI-powered solutions**.
+I'm a B.Tech Information Technology student passionate about building **full-stack web applications, REST APIs, and AI and Machine Learning solutions**.
 
 I enjoy turning ideas into practical software, learning new technologies, and solving problems with clean and maintainable code.
 
@@ -10,12 +10,12 @@ I enjoy turning ideas into practical software, learning new technologies, and so
 
 ## 🚀 About Me
 
-- 🎓 B.Tech in Information Technology
-- 💻 Interested in **Full-Stack Development & AI**
-- 🧠 Practicing **DSA, OOP, DBMS & SQL**
-- 🔐 Building applications with **REST APIs, JWT Authentication & MongoDB**
-- 🌱 Currently improving my skills in **backend development, system design and AI integration**
-- 🤝 Open to internships, collaborations and software development opportunities
+-  B.Tech in Information Technology
+-  Interested in **Full-Stack Development & AI**
+- Practicing **DSA, OOP, DBMS & SQL**
+- Building applications with **REST APIs, JWT Authentication & MongoDB**
+-  Currently improving my skills in **backend development, system design and AI integration**
+-  Open to internships, collaborations and software development opportunities
 
 ---
 
